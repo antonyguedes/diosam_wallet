@@ -1,0 +1,9 @@
+ALTER TABLE users ADD COLUMN solana_pubkey TEXT;
+
+CREATE TABLE IF NOT EXISTS user_assets (
+    id BIGSERIAL PRIMARY KEY NOT NULL,
+    user_id BIGINT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    asset_id BIGINT NOT NULL REFERENCES assets(id) ON DELETE CASCADE,
+    amount DOUBLE PRECISION NOT NULL DEFAULT 0,
+    UNIQUE(user_id, asset_id)
+);

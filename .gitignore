@@ -1,3 +1,4 @@
 /target
 .env
-
+platform.json
+test-ledger/

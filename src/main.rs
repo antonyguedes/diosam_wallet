@@ -5,6 +5,7 @@ pub mod error;
 pub mod models;
 pub mod routes;
 pub mod repository;
+pub mod solana;
 
 use crate::app::App;
 
