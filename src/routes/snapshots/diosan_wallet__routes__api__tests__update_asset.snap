@@ -1,0 +1,9 @@
+---
+source: src/routes/api.rs
+expression: updated_asset
+---
+{
+  "id": 1,
+  "name": "Sui",
+  "unit_value": 1927.19
+}
